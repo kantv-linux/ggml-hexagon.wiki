@@ -74,7 +74,7 @@ Qualcomm® AI Engine Direct API and the associated software stack provides all t
 
 The ggml-qnn(aka llama.cpp QNN backend) is intended to accelerate LLM inference by the great llama.cpp on **Qualcomm SoC** equipped device, such as Android smartphone, WoA(Windows on ARM) device.
 
-## how to build ggml‐qnn source code for Android and verify ggml-qnn backend on Android device
+## How to build ggml‐qnn source code for Android and verify ggml-qnn backend on Android device
 
 ```  
   git clone https://github.com/kantv-ai/llama.cpp
@@ -88,11 +88,11 @@ The ggml-qnn(aka llama.cpp QNN backend) is intended to accelerate LLM inference 
 
 we can find that this backend works fine as expected with ASR inference via whisper.cpp and LLM inference via llama.cpp on Xiaomi14(equipped with Qualcomm Snapdragon 8 Gen 3))  from the log output  of "adb logcat | grep KANTV".
 
-## how to build ggml‐qnn source code for WoA(Windows on ARM) device
+## How to build ggml‐qnn source code for WoA(Windows on ARM) device
 
 TBD
 
-## status
+## Status
 02/2025
  - <b>data path</b> of ggml-qnn backend works pretty good as expected with whisper.cpp and llama.cpp and the official command line tool "test-backend-ops" & "llama-cli" has verified on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone)
   - Support OPs
@@ -100,10 +100,10 @@ TBD
   - NPU RPC feature(PoC has done on 04/2024)
     - disabled
 
-## roadmanp
+## Roadmap
  - offload mulmat to Qualcomm Hexagon NPU
 
-## general notes
+## General notes
 
 
 - **put everything in one single source file(ggml-qnn.cpp)**(because it's very **helpful** for other experienced programmers be involved  in dev activity which **similar to** what ggerganov did in [the very beginning of ggml.c](https://github.com/ggml-org/ggml/blob/d406ddb970f68fec6305807f4e8e2535caed1af4/src/ggml.c)/llama.cpp or what Intel did in the very beginning of ggml-sycl.cpp) and enable it works pretty good  **before code reconstruction via C++**. pls **follow this coding style** and thanks for your cooperation.
@@ -112,7 +112,7 @@ TBD
 
 of course,it's greatly welcomed that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp community which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp, or [PowerInfer team](https://github.com/SJTU-IPADS/PowerInfer) from [SJTU](https://en.sjtu.edu.cn) can open source their implementation of ggml-qnn in the future.
 
-## known closed-source implementation of ggml-qnn
+## Some known closed-source implementation of ggml-qnn
 - https://github.com/SJTU-IPADS/PowerInfer
 
 
