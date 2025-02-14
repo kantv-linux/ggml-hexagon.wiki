@@ -88,3 +88,11 @@ The ggml-qnn(aka llama.cpp QNN backend) is intended to support LLM inference wit
 ## how to build ggml‐qnn source code for WoA(Windows on ARM) device
 
 TBD
+
+## status
+- 02/13/2025
+ - data path works pretty good as expected with whisper.cpp and llama.cpp and test-backend-ops and llama-cli with ggml-qnn backend and verified on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone)
+  - Support OPs
+    - GGML_OP_ADD
+  - NPU RPC feature
+    - disabled
