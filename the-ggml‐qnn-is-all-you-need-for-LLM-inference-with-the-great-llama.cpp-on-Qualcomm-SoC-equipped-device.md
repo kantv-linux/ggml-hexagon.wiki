@@ -110,5 +110,10 @@ TBD
 
 ## closed-source implementation of ggml-qnn
 - https://github.com/SJTU-IPADS/PowerInfer
-![Screenshot from 2025-02-14 18-31-35](https://github.com/user-attachments/assets/157dd8d1-fba9-4542-a293-5209dcee8717)
+
+
+![Screenshot from 2025-02-14 18-32-56](https://github.com/user-attachments/assets/9ca1afa2-fae3-4350-b96d-cfe8bd9551bb)
+
+
+
 - ...
