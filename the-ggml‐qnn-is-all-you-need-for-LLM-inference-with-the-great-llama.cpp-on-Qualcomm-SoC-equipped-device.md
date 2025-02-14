@@ -125,3 +125,8 @@ of course,it's greatly welcomed that Qualcomm's QTI/QuIC can submit an official 
 
 
 - ...
+
+**Updated news**
+
+Qualcomm engineers have been participating in llama.cpp development for some time now ;-)
+https://github.com/ggerganov/llama.cpp/discussions/8273#discussioncomment-11418311
