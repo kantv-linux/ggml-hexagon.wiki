@@ -101,6 +101,9 @@ TBD
   - NPU RPC feature(PoC has done on 04/2024)
     - disabled
 
+04/2024
+ - <a href="https://github.com/zhouwg/kantv/issues/121">PoC:add QNN backend for Qualcomm mobile SoC</a>
+
 ## Roadmap
  - offload mulmat to Qualcomm Hexagon NPU
 
