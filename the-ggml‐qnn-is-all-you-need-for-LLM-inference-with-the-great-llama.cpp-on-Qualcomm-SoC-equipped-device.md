@@ -12,7 +12,7 @@
 - On ppc64 architectures utilizes VSX intrinsics
 - <b>No third-party dependencies</b>
 - <b>Zero memory allocations during runtime</b>
-- [all in one source file](https://github.com/ggerganov/ggml/blob/master/src/ggml.c) and similar to [imgui](https://github.com/ocornut/imgui/blob/master/imgui.cpp)(this is just personal opinion and I really like it, this is a NEW coding style and the requirements for programmer is relatively high and very helpful for experienced programmer although this coding style may not be acceptable in large commercial IT companies because it violates some so-called principles of modern software engineering)
+- [all in one source file](https://github.com/ggml-org/ggml/blob/d406ddb970f68fec6305807f4e8e2535caed1af4/src/ggml.c) and similar to [imgui](https://github.com/ocornut/imgui/blob/master/imgui.cpp)(this is just personal opinion and I really like it, this is a NEW coding style and the requirements for programmer is relatively high and very helpful for experienced programmer although this coding style may not be acceptable in large commercial IT companies because it violates some so-called principles of modern software engineering)
 
  There are five "killer/heavyweight" AI applications based on GGML:
 
