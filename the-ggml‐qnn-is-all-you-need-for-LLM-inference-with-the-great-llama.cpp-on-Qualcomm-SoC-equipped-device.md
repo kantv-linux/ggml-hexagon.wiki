@@ -72,7 +72,7 @@ Qualcomm® AI Engine Direct API and the associated software stack provides all t
 
 ## About ggml-qnn
 
-The ggml-qnn(aka llama.cpp QNN backend) is intended to support LLM inference with the great llama.cpp on **Qualcomm SoC** equipped device, such as Android smartphone, WoA(Windows on ARM) device.
+The ggml-qnn(aka llama.cpp QNN backend) is intended to accelerate LLM inference with the great llama.cpp on **Qualcomm SoC** equipped device, such as Android smartphone, WoA(Windows on ARM) device.
 
 ## how to build ggml‐qnn source code for Android device
 
