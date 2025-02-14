@@ -106,11 +106,11 @@ TBD
 ## general notes
 
 
-- **put everything in one single source file(ggml-qnn.cpp)**(because it's very **helpful** for other experienced programmers be involved  in dev activity which **similar to** what ggerganov did in the very beginning of ggml.c/llama.cpp or what Intel did in the very beginning of ggml-sycl.cpp) and enable it works pretty good  **before code reconstruction via C++**. pls **follow this coding style** and thanks for your cooperation.
+- **put everything in one single source file(ggml-qnn.cpp)**(because it's very **helpful** for other experienced programmers be involved  in dev activity which **similar to** what ggerganov did in [the very beginning of ggml.c](https://github.com/ggml-org/ggml/blob/d406ddb970f68fec6305807f4e8e2535caed1af4/src/ggml.c)/llama.cpp or what Intel did in the very beginning of ggml-sycl.cpp) and enable it works pretty good  **before code reconstruction via C++**. pls **follow this coding style** and thanks for your cooperation.
 
 - our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>. we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a> and [**breakthrough** non-source-code help from chiwwang@Qualcomm Technologies Inc](https://github.com/zhouwg/kantv/issues/121#issuecomment-2036126962), so there is **NO IPR concern** with this "semi clean-room" implementation. BTW, any other similar PRs in upstream llama.cpp community are greatly welcomed so we can learning something from them.
 
-of course,it's greatly welcomed that Qualcomm's QTI/QUIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp, or [PowerInfer team](https://github.com/SJTU-IPADS/PowerInfer) from [SJTU](https://en.sjtu.edu.cn) can open source their implementation of ggml-qnn in the future.
+of course,it's greatly welcomed that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp, or [PowerInfer team](https://github.com/SJTU-IPADS/PowerInfer) from [SJTU](https://en.sjtu.edu.cn) can open source their implementation of ggml-qnn in the future.
 
 ## known closed-source implementation of ggml-qnn
 - https://github.com/SJTU-IPADS/PowerInfer
