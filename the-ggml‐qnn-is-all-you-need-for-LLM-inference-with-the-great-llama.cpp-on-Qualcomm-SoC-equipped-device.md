@@ -14,16 +14,16 @@
 - <b>Zero memory allocations during runtime</b>
 - [all in one source file](https://github.com/ggml-org/ggml/blob/d406ddb970f68fec6305807f4e8e2535caed1af4/src/ggml.c) and similar to [imgui](https://github.com/ocornut/imgui/blob/master/imgui.cpp)(this is just personal opinion and I really like it, this is a NEW coding style and the requirements for programmer is relatively high and very helpful for experienced programmer although this coding style may not be acceptable in large commercial IT companies because it violates some so-called principles of modern software engineering)
 
- There are five "killer/heavyweight" AI applications based on GGML:
+ There are three "killer/heavyweight" AI applications based on GGML:
 
 - Audio2Text(aka ASR)  [whisper.cpp](https://github.com/ggerganov/whisper.cpp)
 - Running LLM locally [ llama.cpp](https://github.com/ggerganov/llama.cpp)
-- Text2Image [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)
-- Text2Speech(aka TTS) [ bark.cpp](https://github.com/PABannier/bark.cpp)
 - Ollama [Ollama](https://github.com/ollama/ollama)
 
 
  There are also some open source C/C++ open source AI projects/examples  based on GGML:
+- Text2Image [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)
+- Text2Speech(aka TTS) [ bark.cpp](https://github.com/PABannier/bark.cpp)
 - [X] Example of GPT-2 inference [examples/gpt-2](https://github.com/ggerganov/ggml/tree/master/examples/gpt-2)
 - [X] Example of GPT-J inference [examples/gpt-j](https://github.com/ggerganov/ggml/tree/master/examples/gpt-j)
 - [X] Example of LLaMA training [ggerganov/llama.cpp/examples/baby-llama](https://github.com/ggerganov/llama.cpp/tree/master/examples/baby-llama)
