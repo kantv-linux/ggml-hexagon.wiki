@@ -24,6 +24,7 @@
  There are also some open source C/C++ open source AI projects/examples  based on GGML:
 - Text2Image [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)
 - Text2Speech(aka TTS) [ bark.cpp](https://github.com/PABannier/bark.cpp)
+- PowerInfer https://github.com/SJTU-IPADS/PowerInfer
 - [X] Example of GPT-2 inference [examples/gpt-2](https://github.com/ggerganov/ggml/tree/master/examples/gpt-2)
 - [X] Example of GPT-J inference [examples/gpt-j](https://github.com/ggerganov/ggml/tree/master/examples/gpt-j)
 - [X] Example of LLaMA training [ggerganov/llama.cpp/examples/baby-llama](https://github.com/ggerganov/llama.cpp/tree/master/examples/baby-llama)
