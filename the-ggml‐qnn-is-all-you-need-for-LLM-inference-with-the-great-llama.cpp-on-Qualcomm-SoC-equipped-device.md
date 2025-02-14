@@ -100,3 +100,7 @@ TBD
 
 ## roadmanp
  - offload mulmat to Qualcomm Hexagon NPU
+
+## general notes
+
+our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>. we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a>, so there is NO IPR concern with this "semi clean-room" implementation. BTW, any other similar PRs in upstream llama.cpp community are greatly welcomed so we can learning something from them.of course,it's great that Qualcomm's QTI/QUIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp.
