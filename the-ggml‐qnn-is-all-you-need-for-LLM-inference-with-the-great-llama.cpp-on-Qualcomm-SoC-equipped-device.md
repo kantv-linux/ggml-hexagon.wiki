@@ -96,3 +96,6 @@ TBD
     - GGML_OP_ADD
   - NPU RPC feature
     - disabled
+
+## roadmanp
+ - offload mulmat to Qualcomm Hexagon NPU
