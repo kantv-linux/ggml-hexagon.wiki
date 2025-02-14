@@ -1,0 +1,90 @@
+## About ggml
+
+1.[GGML](https://github.com/ggerganov/ggml) is a very <b>compact</b>/highly optimization pure C/C++ machine learning library. GGML is also the solid cornerstone of the amazing [whisper.cpp](https://github.com/ggerganov/whisper.cpp) and the magic [llama.cpp](https://github.com/ggerganov/llama.cpp). Compared to some well-known machine learning frameworks/libraries (e.g. Google TensorFlow, Microsoft ONNX, Meta PyTorch, Baidu PaddlePaddle......), GGML does <b>not</b> have much/complex/complicated/redundant/… <b>encapsulation</b>, so it's <b>very very very useful/helpful/educational</b> for AI beginner(such as me). <!--By studying the internals of GGML, you will know what real AI is and what is behind LLM models and how these AI models work in less than 1 month(less than 2 weeks if your IQ is above 130 ------ the baseline IQ to enter [China's top university](https://en.wikipedia.org/wiki/Project_985)(China has a population of 1.4 billion and there are only about 50 top domestic universities), less than 1 week if your IQ is above 150 ------ original author of [FFmpeg](https://ffmpeg.org/), original author of [TensorFlow](https://github.com/tensorflow/tensorflow), original author of [TVM](https://github.com/apache/tvm), original author of [Caffe](https://github.com/BVLC/caffe), original author of [GGML](https://github.com/ggerganov/ggml)). Another thing, tracking code and coding with the GGML API in real task is a good way to study the internals of GGML.--> In general, GGML has following features:
+
+- Written in C
+- 16-bit float support
+- Integer quantization support (4-bit, 5-bit, 8-bit, etc.)
+- Automatic differentiation
+- ADAM and L-BFGS optimizers
+- Optimized for Apple Silicon
+- On x86 architectures utilizes AVX / AVX2 intrinsics
+- On ppc64 architectures utilizes VSX intrinsics
+- <b>No third-party dependencies</b>
+- <b>Zero memory allocations during runtime</b>
+- [all in one source file](https://github.com/ggerganov/ggml/blob/master/src/ggml.c) and similar to [imgui](https://github.com/ocornut/imgui/blob/master/imgui.cpp)(this is just personal opinion and I really like it, this is a NEW coding style and the requirements for programmer is relatively high and very helpful for experienced programmer, this coding style may not be acceptable in large commercial IT companies because it violates some principles of modern software engineering)
+
+ There are four "killer/heavyweight" AI applications based on GGML:
+
+- Audio2Text(aka ASR)  [whisper.cpp](https://github.com/ggerganov/whisper.cpp)
+- Running LLM locally [ llama.cpp](https://github.com/ggerganov/llama.cpp)
+- Text2Image [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)
+- Text2Speech(aka TTS) [ bark.cpp](https://github.com/PABannier/bark.cpp)
+
+
+ There are also some open source C/C++ open source AI projects/examples  based on GGML:
+- [X] Example of GPT-2 inference [examples/gpt-2](https://github.com/ggerganov/ggml/tree/master/examples/gpt-2)
+- [X] Example of GPT-J inference [examples/gpt-j](https://github.com/ggerganov/ggml/tree/master/examples/gpt-j)
+- [X] Example of LLaMA training [ggerganov/llama.cpp/examples/baby-llama](https://github.com/ggerganov/llama.cpp/tree/master/examples/baby-llama)
+- [X] Example of Falcon inference [cmp-nct/ggllm.cpp](https://github.com/cmp-nct/ggllm.cpp)
+- [X] Example of BLOOM inference [NouamaneTazi/bloomz.cpp](https://github.com/NouamaneTazi/bloomz.cpp)
+- [X] Example of RWKV inference [saharNooby/rwkv.cpp](https://github.com/saharNooby/rwkv.cpp)
+- [x] Example of SAM inference [examples/sam](https://github.com/ggerganov/ggml/tree/master/examples/sam)
+- [X] Example of BERT inference [skeskinen/bert.cpp](https://github.com/skeskinen/bert.cpp)
+- [X] Example of BioGPT inference [PABannier/biogpt.cpp](https://github.com/PABannier/biogpt.cpp)
+- [X] Example of Encodec inference [PABannier/encodec.cpp](https://github.com/PABannier/encodec.cpp)
+- [X] Example of CLIP inference [monatis/clip.cpp](https://github.com/monatis/clip.cpp)
+- [X] Example of MiniGPT4 inference [Maknee/minigpt4.cpp](https://github.com/Maknee/minigpt4.cpp)
+- [X] Example of ChatGLM inference [li-plus/chatglm.cpp](https://github.com/li-plus/chatglm.cpp)
+- [X] Example of Qwen inference [QwenLM/qwen.cpp](https://github.com/QwenLM/qwen.cpp)
+- [X] Example of YOLO inference [examples/yolo](https://github.com/ggerganov/ggml/tree/master/examples/yolo)
+- [X] Example of ViT inference [staghado/vit.cpp](https://github.com/staghado/vit.cpp)
+- [X] Example of multiple LLMs inference [foldl/chatllm.cpp](https://github.com/foldl/chatllm.cpp)
+  
+## About Qualcomm QNN
+**QNN**(Qualcomm Neural Network, aka Qualcomm AI Engine Direct) SDK is verified to work with the following versions of the ML frameworks:
+
+<ul>
+<li>TensorFlow: tf-1.15.0, or tf-2.10.1 </li>
+<li>TFLite: tflite-2.3.0 </li>
+<li> PyTorch: torch-1.13.1</li>
+<li> ONNX: onnx-1.11.0 </li>
+</ul>
+
+
+The Qualcomm® AI Engine Direct architecture is designed to be modular and allows for clean separation in the software for different hardware cores/accelerators such as the CPU, GPU and DSP that are designated as backends. Learn more about Qualcomm® AI Engine Direct backends here.
+
+![Screenshot from 2024-04-14 11-42-14](https://github.com/zhouwg/kantv/assets/6889919/5d8de93a-7b02-4d6b-8b7f-19d2f829dd4d)
+
+The Qualcomm® AI Engine Direct backends for different hardware cores/accelerators are compiled into individual core-specific libraries that come packaged with the SDK.
+
+
+One of the key highlights of Qualcomm® AI Engine Direct is that it provides a unified API to delegate operations such as graph creation and execution across all hardware accelerator backends. This allows users to treat Qualcomm® AI Engine Direct as a hardware abstraction API and port applications easily to different cores.
+
+
+The Qualcomm® AI Engine Direct API is designed to support an efficient execution model with capabilities such as graph optimizations to be taken care of internally. At the same time however, it leaves out broader functionality such as model parsing and network partitioning to higher level frameworks.
+
+Qualcomm® AI Engine Direct API and the associated software stack provides all the constructs required by an application to construct, optimize and execute network models on the desired hardware accelerator core. Key constructs are illustrated by the Qualcomm AI Engine Direct Components - High Level View diagram.
+
+
+![qnn-arch](https://github.com/zhouwg/kantv/assets/6889919/4f4881a6-9a91-4477-aeb2-193591375d75)
+
+## About ggml-qnn
+
+The ggml-qnn(aka llama.cpp QNN backend) is intended to support LLM inference with the great llama.cpp on **Qualcomm SoC** equipped device, such as Android smartphone, WoA(Windows on ARM) device.
+
+## how to build ggml‐qnn source code for Android device
+
+```  
+  git clone https://github.com/kantv-ai/llama.cpp
+  cd llama.cpp
+  git checkout kantvai-ggmlqnn
+  ./scripts/build-run-android.sh build          (it'll setup local build envs automatically and build the entire project)
+  ./scripts/build-run-android.sh updateqnnlib   (upload Qualcomm's QNN binary runtime libs to Android phone)
+  ./scripts/build-run-android.sh run_llamacli   (running llama-cli on Android pohone)
+  ./scripts/build-run-android.sh run_testop     (running test-backend-ops on Android phone)
+```
+
+## how to build ggml‐qnn source code for WoA(Windows on ARM) device
+
+TBD
