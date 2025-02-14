@@ -107,3 +107,8 @@ TBD
 - **put everything in one single source file(ggml-qnn.cpp)**(because it's very **helpful** for other experienced programmers be involved  in dev activity which **similar to** what ggerganov did in the very beginning of ggml.c/llama.cpp or what Intel did in the very beginning of ggml-sycl.cpp) and enable it works pretty good  **before code reconstruction via C++**. pls **follow this coding style** and thanks for your cooperation.
 
 - our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>. we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a>, so there is NO IPR concern with this "semi clean-room" implementation. BTW, any other similar PRs in upstream llama.cpp community are greatly welcomed so we can learning something from them.of course,it's great that Qualcomm's QTI/QUIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp.
+
+## closed-source implementation of ggml-qnn
+- https://github.com/SJTU-IPADS/PowerInfer
+![Screenshot from 2025-02-14 18-31-35](https://github.com/user-attachments/assets/157dd8d1-fba9-4542-a293-5209dcee8717)
+- ...
