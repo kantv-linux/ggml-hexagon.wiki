@@ -87,7 +87,7 @@ The ggml-qnn(aka llama.cpp QNN backend) is intended to accelerate LLM inference 
   ./scripts/build-run-android.sh run_testop     (running test-backend-ops on Android phone)
 ```
 
-we can find that this backend works fine as expected with ASR inference via whisper.cpp and LLM inference via llama.cpp on Xiaomi14(equipped with Qualcomm Snapdragon 8 Gen 3))  from the log output  of "adb logcat | grep KANTV".
+we can find that this backend works fine as expected from the log output  of "adb logcat | grep ggml-qnn".
 
 ## How to build ggml‐qnn source code for WoA(Windows on ARM) device
 
