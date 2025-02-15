@@ -46,7 +46,7 @@ anyway, as we said before:
 _we'd like to continue to execute on roadmap before to succeed at final mission._(this sentence borrowed from Sam Altman)
 
 
-
+btw, de-quantize in function ggml_qnn_mul_mat is another topic, we will discuss it later.
 
 **4.Acknowledgement**
 
@@ -57,7 +57,7 @@ https://github.com/microsoft/onnxruntime/pull/22639
 
 https://github.com/pytorch/executorch/blob/main/backends/qualcomm/builders/op_matmul.py
 
-btw, de-quantize in function ggml_qnn_mul_mat is another topic, we will discuss it later.
+
 
 <!--
 https://discuss.pytorch.org/t/support-of-dynamic-and-static-shape-in-one-module/208561
