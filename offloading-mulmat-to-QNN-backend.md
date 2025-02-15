@@ -32,7 +32,7 @@ we need to perform a transpose operation when offloading mulmat to QNN backend(t
 
 ### 2. limitation of QNN
 
-as @centwang said from MS's ONNX community:
+as @centwang [mentioned from MS's ONNX community](https://github.com/microsoft/onnxruntime/pull/22639#issue-2620522447):
 
 _ONNX's MatMul is same as numpy.matmul, which supports input tensors with rank >= 1. But QNN's MatMul can only support input tensors with rank >= 2. This PR is to add MatMulOpBuilder for QNN EP to build QNN graph to support all possible cases of ONNX's MatMul, by adding Reshape nodes if necessary, e.g., if Reshape 1D input to 2D if exists, and Reshape output to expected shape at the end._
 
