@@ -36,11 +36,11 @@ as @centwang [mentioned from MS's ONNX community](https://github.com/microsoft/o
 
 _ONNX's MatMul is same as numpy.matmul, which supports input tensors with rank >= 1. But **QNN's MatMul can only support input tensors with rank >= 2**. This PR is to add MatMulOpBuilder for QNN EP to build QNN graph to support all possible cases of ONNX's MatMul, by adding Reshape nodes if necessary, e.g., if Reshape 1D input to 2D if exists, and Reshape output to expected shape at the end._
 
+<!--
 ## 3.Conclusion
 
  now our team already know how to handle this topic correctly with a clean-room(with help from Google) implementation(we wrote a self-made command line tool for purpose of test/verify/validate...) .
 
-<!--
 we'd like to open relative source code after our **initial PR**(which already verified with the official llama-cli and test-backend-ops command line tool on Snapdragon based Android phone) can be accepted in the upstream llama.cpp community.we know this thought probably doesn't make sense and we hope this "semi clean-room" and concise implmentation of ggml-qnn could be a good starting-point of ggml-qnn in the upstream llama.cpp community.
 
 
@@ -59,8 +59,9 @@ we also hope this "semi clean-room" and concise implementation of ggml-qnn can b
 
 -->
 btw, de-quantize in function ggml_qnn_mul_mat is another topic(in the fact, there already perfect implementation in ggml's internal), we will discuss it later.
+-->
 
-## 4.Acknowledgement
+## 3.Acknowledgement
 
 thanks to the following refs:
 
