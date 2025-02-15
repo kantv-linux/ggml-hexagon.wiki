@@ -45,7 +45,9 @@ anyway, before the official PR of ggml-qnn from Qualcomm can been seen in the up
 
 _we'd like to continue to execute on roadmap before to succeed at final mission._(this sentence borrowed from Sam Altman)
 
-we think our effort in ggml-qnn can be considered an example of GGML way: try crazy ideas, build wild demos, and push the edge of what’s possible.
+we think our effort in ggml-qnn can be considered an example of GGML way:
+
+_try crazy ideas, build wild demos, and push the edge of what’s possible._
 
 btw, de-quantize in function ggml_qnn_mul_mat is another topic, we will discuss it later.
 
