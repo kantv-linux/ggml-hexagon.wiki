@@ -1,6 +1,4 @@
-key-point:
-
-a 3x 2 f32 matrix which means 3 rows and 2 columns.
+a 3x2 f32 matrix which means 3 rows and 2 columns.
 
 in ggml, it could be created from:
 ```
