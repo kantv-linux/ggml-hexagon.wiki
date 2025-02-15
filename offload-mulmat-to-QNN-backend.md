@@ -27,3 +27,5 @@ we need to do transpose when offloading mulmat to QNN backend(this already menti
 
 now our team already know how to do that with QNN backend correctly.
 
+
+ref:https://discuss.pytorch.org/t/support-of-dynamic-and-static-shape-in-one-module/208561
