@@ -43,7 +43,7 @@ _ONNX's MatMul is same as numpy.matmul, which supports input tensors with rank >
 
 anyway, as we said before:
 
-_we'd like to continue to execute on roadmap before to succeed at final mission._
+_we'd like to continue to execute on roadmap before to succeed at final mission._(this sentence borrowed from Sam Altman)
 
 
 
