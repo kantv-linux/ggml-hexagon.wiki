@@ -55,6 +55,9 @@ we clearly know that these knowledge is very simple for the real AI expert, but 
 
 _try crazy ideas, build wild demos, and push the edge of what’s possible._
 
+we also hope this "semi clean-room" and concise implementation of ggml-qnn can be accepted and could be a good starting-point of ggml-qnn in the upstream llama.cpp community.
+
+
 btw, de-quantize in function ggml_qnn_mul_mat is another topic(in the fact, there already perfect implementation in ggml's internal), we will discuss it later.
 
 ## 4.Acknowledgement
