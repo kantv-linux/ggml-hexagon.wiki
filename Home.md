@@ -1,1 +1,2 @@
-Welcome to the llama.cpp wiki!
+Welcome to the ggml-qnn(Qualcomm QNN backend for llama.cpp) wiki!
+
