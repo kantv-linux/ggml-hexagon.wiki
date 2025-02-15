@@ -36,7 +36,9 @@ as @centwang [mentioned from MS's ONNX community](https://github.com/microsoft/o
 
 _ONNX's MatMul is same as numpy.matmul, which supports input tensors with rank >= 1. But **QNN's MatMul can only support input tensors with rank >= 2**. This PR is to add MatMulOpBuilder for QNN EP to build QNN graph to support all possible cases of ONNX's MatMul, by adding Reshape nodes if necessary, e.g., if Reshape 1D input to 2D if exists, and Reshape output to expected shape at the end._
 
-now our team already know how to handle this topic correctly, thanks to the following refs:
+## 3.Conclusion
+
+ now our team already know how to handle this topic correctly, thanks to the following refs:
 
 
 https://github.com/microsoft/onnxruntime/pull/22639
