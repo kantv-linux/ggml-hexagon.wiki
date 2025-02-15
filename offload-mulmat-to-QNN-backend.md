@@ -27,7 +27,7 @@ ne[1] = 3
 ``` 
 
 
-we need to perform a transpose operation when offloading mulmat to QNN backend(this already mentioned from a forked llama.cpp project which from a Chinese programmer or a closed PR in the upstream llama.cpp community).
+we need to perform a transpose operation when offloading mulmat to QNN backend.
 
 
 ### 2. limitation of QNN
@@ -57,7 +57,7 @@ https://github.com/microsoft/onnxruntime/pull/22639
 
 https://github.com/pytorch/executorch/blob/main/backends/qualcomm/builders/op_matmul.py
 
-
+thanks for that a Chinese programmer already mentioned the first key-point in a closed PR in the upstream llama.cpp community.
 
 <!--
 https://discuss.pytorch.org/t/support-of-dynamic-and-static-shape-in-one-module/208561
