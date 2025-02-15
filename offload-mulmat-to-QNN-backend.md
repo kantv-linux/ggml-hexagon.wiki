@@ -27,7 +27,7 @@ ne[1] = 3
 ``` 
 
 
-we need to perform a transpose operation when offloading mulmat to QNN backend.
+there is gap between ggml mulmat and QNN mulmat,we need to perform a transpose operation when offloading mulmat to QNN backend.
 
 
 ### 2. limitation of QNN
