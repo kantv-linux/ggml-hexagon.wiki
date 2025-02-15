@@ -57,7 +57,7 @@ https://github.com/microsoft/onnxruntime/pull/22639
 
 https://github.com/pytorch/executorch/blob/main/backends/qualcomm/builders/op_matmul.py
 
-thanks for that a Chinese programmer already mentioned the first key-point in a closed PR in the upstream llama.cpp community which he could contribute idea or source code in our first PR(with a single source file ggml-qnn.cpp) in the upstream llama.cpp community rather than hard-fork our first PR in upstream.
+thanks to a Chinese programmer who has already mentioned the first key-point in a closed PR from the upstream llama.cpp community althought we still think that he could contribute meaningful idea or source code in our first PR(with a single source file ggml-qnn.cpp) in the upstream llama.cpp community directly rather than hard-fork our first PR.
 
 <!--
 https://discuss.pytorch.org/t/support-of-dynamic-and-static-shape-in-one-module/208561
