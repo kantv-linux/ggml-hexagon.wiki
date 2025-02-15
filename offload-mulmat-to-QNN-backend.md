@@ -41,7 +41,7 @@ _ONNX's MatMul is same as numpy.matmul, which supports input tensors with rank >
  now our team already know how to handle this topic correctly with a clean-room implementation(we wrote a self-made command line tool for purpose of test/verify/validate...) , we'd like to open relative source code after our **initial PR**(which already verified with the official llama-cli and test-backend-ops command line tool on Snapdragon based Android phone) can be accepted in the upstream llama.cpp community.we hope this "semi clean-room" and concise implmentation of ggml-qnn could be a good starting-point of ggml-qnn in the upstream llama.cpp community.
 
 
-anyway, before the official PR of ggml-qnn from Qualcomm can be seen in the upstream llama.cpp community, as we said before:
+anyway, before the official PR of ggml-qnn from Qualcomm can be seen in the upstream llama.cpp community, as we said in our second PR:
 
 _we'd like to continue to execute on roadmap before to succeed at final mission._(this sentence borrowed from Sam Altman)
 
