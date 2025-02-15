@@ -45,7 +45,7 @@ anyway, before the official PR of ggml-qnn from Qualcomm can be seen in the upst
 
 _we'd like to continue to execute on roadmap before to succeed at final mission._(this sentence borrowed from Sam Altman)
 
-we think our effort in ggml-qnn can be considered an example of GGML way:
+we know these knowledge is very simple for the real AI expert, but we think our effort in ggml-qnn can be considered an example of GGML way:
 
 _try crazy ideas, build wild demos, and push the edge of what’s possible._
 
