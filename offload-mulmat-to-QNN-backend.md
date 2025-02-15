@@ -38,12 +38,18 @@ _ONNX's MatMul is same as numpy.matmul, which supports input tensors with rank >
 
 ## 3.Conclusion
 
- now our team already know how to handle this topic correctly with a clean-room implementation(we wrote a self-made command line tool for purpose of test/verify/validate...) , we'd like to open relative source code after our **initial PR**(which already verified with the official llama-cli and test-backend-ops command line tool on Snapdragon based Android phone) can be accepted in the upstream llama.cpp community.we know this thought probably doesn't make sense and we hope this "semi clean-room" and concise implmentation of ggml-qnn could be a good starting-point of ggml-qnn in the upstream llama.cpp community.
+ now our team already know how to handle this topic correctly with a clean-room implementation(we wrote a self-made command line tool for purpose of test/verify/validate...) .
+
+<!--
+we'd like to open relative source code after our **initial PR**(which already verified with the official llama-cli and test-backend-ops command line tool on Snapdragon based Android phone) can be accepted in the upstream llama.cpp community.we know this thought probably doesn't make sense and we hope this "semi clean-room" and concise implmentation of ggml-qnn could be a good starting-point of ggml-qnn in the upstream llama.cpp community.
+
 
 
 anyway, before the official PR of ggml-qnn from Qualcomm can be seen in the upstream llama.cpp community, as we said in our second PR:
 
 _we'd like to continue to execute on roadmap before to succeed at final mission._(this sentence borrowed from Sam Altman)
+-->
+
 
 we clearly know that these knowledge is very simple for the real AI expert, but we think our effort in ggml-qnn can be considered an example of GGML way:
 
@@ -60,7 +66,10 @@ https://github.com/microsoft/onnxruntime/pull/22639
 
 https://github.com/pytorch/executorch/blob/main/backends/qualcomm/builders/op_matmul.py
 
-thanks to a Chinese programmer who has already mentioned the first key-point in our second PR from the upstream llama.cpp community. at the same time, we still think that this Chinese programmer could contribute meaningful idea or source code in our first PR or second PR in the upstream llama.cpp community directly rather than hard-fork our first PR and then claim that our work is a duplicated effort. anyway, we sincerely respect the freedom of everyone in llama.cpp community and we agree that's also the GGML way.
+thanks to a Chinese programmer who has already mentioned the first key-point in our second PR from the upstream llama.cpp community.
+
+<!--
+ at the same time, we still think that this Chinese programmer could contribute meaningful idea or source code in our first PR or second PR in the upstream llama.cpp community directly rather than hard-fork our first PR and then claim that our work is a duplicated effort. anyway, we sincerely respect the freedom of everyone in llama.cpp community and we agree that's also the GGML way.-->
 
 <!--
 https://discuss.pytorch.org/t/support-of-dynamic-and-static-shape-in-one-module/208561
