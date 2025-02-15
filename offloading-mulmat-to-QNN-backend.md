@@ -43,4 +43,6 @@ https://github.com/microsoft/onnxruntime/pull/22639
 
 https://github.com/pytorch/executorch/blob/main/backends/qualcomm/builders/op_matmul.py
 
+<!--
 https://discuss.pytorch.org/t/support-of-dynamic-and-static-shape-in-one-module/208561
+-->
