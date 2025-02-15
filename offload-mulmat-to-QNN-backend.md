@@ -4,12 +4,24 @@ in ggml, it could be created from:
 ```
 struct ggml_tensor* matrix = ggml_new_tensor_2d(ctx, GGML_TYPE_F32, 2, 3);
 
-which 
+```
 
+which like this:
+
+```
+    +---+---+
+    | 0 | 1 |
+    +---+---+
+    | 2 | 3 |
+    +---+---+
+    | 4 | 5 |
+    +---+---+ 
+with
 ne[0] = 2
 ne[1] = 3
 
-```
+``` 
+
 
 we need to do transpose when offloading mulmat to QNN backend(this already mentioned from a forked llama.cpp project which from a Chinese programmer).
 
