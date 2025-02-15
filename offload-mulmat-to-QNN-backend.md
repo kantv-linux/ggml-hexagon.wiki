@@ -48,7 +48,7 @@ _we'd like to continue to execute on roadmap before to succeed at final mission.
 
 btw, de-quantize in function ggml_qnn_mul_mat is another topic, we will discuss it later.
 
-**4.Acknowledgement**
+## 4.Acknowledgement
 
 thanks to the following refs:
 
