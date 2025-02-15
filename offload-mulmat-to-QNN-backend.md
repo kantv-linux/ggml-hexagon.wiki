@@ -13,5 +13,5 @@ ne[1] = 3
 
 ```
 
-we need to do transpose when offloading mulmat to QNN backend.
+we need to do transpose when offloading mulmat to QNN backend(this already mentioned from a forked llama.cpp project which from a Chinese programmer).
 
