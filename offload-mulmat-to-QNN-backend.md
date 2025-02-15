@@ -1,4 +1,4 @@
-there are two key-points to offload mulmat to QNN backend:
+there are two key-points to handle offloading mulmat to QNN backend properly:
 
 ## 1. transpose
 
