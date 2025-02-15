@@ -49,7 +49,7 @@ we think our effort in ggml-qnn can be considered an example of GGML way:
 
 _try crazy ideas, build wild demos, and push the edge of what’s possible._
 
-btw, de-quantize in function ggml_qnn_mul_mat is another topic, we will discuss it later.
+btw, de-quantize in function ggml_qnn_mul_mat is another topic(in the fact, there already perfect implementation in ggml's internal), we will discuss it later.
 
 ## 4.Acknowledgement
 
