@@ -38,9 +38,10 @@ _ONNX's MatMul is same as numpy.matmul, which supports input tensors with rank >
 
 ## 3.Conclusion
 
- now our team already know how to handle this topic correctly with a clean-room implementation, we'd like to open relative source code after our initial PR of "semi clean-room" and concise implementation of ggml-qnn can be accepted in the upstream llama.cpp community.
+ now our team already know how to handle this topic correctly with a clean-room implementation, we'd like to open relative source code after our initial PR of "semi clean-room" and concise implementation of ggml-qnn can be accepted in the upstream llama.cpp community.we hope this "semi clean-room" and concise implmentation of ggml-qnn could be a good starting-point of ggml-qnn in the upstream llama.cpp community.
 
- thanks to the following refs:
+
+thanks to the following refs:
 
 
 https://github.com/microsoft/onnxruntime/pull/22639
