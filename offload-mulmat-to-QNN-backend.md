@@ -1,3 +1,7 @@
+there are two key-points to offload mulmat to QNN backend:
+
+## 1. transpose
+
 a 3x2 f32 matrix which means 3 rows and 2 columns.
 
 in ggml, it could be created from:
@@ -25,10 +29,13 @@ ne[1] = 3
 
 we need to do transpose when offloading mulmat to QNN backend(this already mentioned from a forked llama.cpp project which from a Chinese programmer).
 
-now our team already know how to do that with QNN backend correctly.
+
+### 2. limitation of QNN
 
 
-ref:
+
+now our team already know how to do that with QNN backend correctly, thanks to the following refs:
+
 
 https://github.com/microsoft/onnxruntime/pull/22639
 
