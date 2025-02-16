@@ -138,7 +138,7 @@ https://github.com/ggerganov/llama.cpp/pull/10693
 
 this is an amazing news for upstream llama.cpp community, hope the official PR of ggml-qnn from Qualcomm can been seen in the upstream llama.cpp community.
 
-anyway, before the official PR of ggml-qnn from Qualcomm can be seen in the upstream llama.cpp community, as we said in our second PR:
+anyway, before the official PR of ggml-qnn from Qualcomm can be seen in the upstream llama.cpp community,
 
 _we'd like to continue to execute on roadmap before to succeed at final mission._(this sentence borrowed from Sam Altman)
 
