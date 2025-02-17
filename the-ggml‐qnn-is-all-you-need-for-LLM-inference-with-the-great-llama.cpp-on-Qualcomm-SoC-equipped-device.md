@@ -105,6 +105,7 @@ TBD
  - <a href="https://github.com/zhouwg/kantv/issues/121">PoC:add QNN backend for Qualcomm mobile SoC</a>
 
 ## Roadmap
+ - fix all relative issues in kantvai-ggmlqnn-npurpc branch
  - offload mulmat to Qualcomm Hexagon NPU
 
 ## General notes
