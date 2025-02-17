@@ -95,7 +95,7 @@ TBD
 
 ## Status
 02/2025
- - <b>data path</b> of ggml-qnn backend works pretty good as expected with whisper.cpp and llama.cpp and the official command line tool "test-backend-ops" & "llama-cli" has verified on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone)
+ - <b>data path</b> of ggml-qnn backend works **pretty good** as expected with whisper.cpp and llama.cpp and the official command line tool "test-backend-ops" & "llama-cli" has verified on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone)
   - Support OPs
     - GGML_OP_ADD
   - NPU RPC feature(PoC has done on 04/2024)
