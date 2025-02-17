@@ -106,7 +106,7 @@ TBD
 
 ## Roadmap
  - fix all relative issues in kantvai-ggmlqnn-npurpc branch
- - offload mulmat to Qualcomm Hexagon NPU(this is not a mandatory step because there are so much AI experts in upstream llama.cpp community) 
+ - offload mulmat to Qualcomm Hexagon NPU(this is not a mandatory step for this project because there are many AI experts in upstream llama.cpp community) 
 
 ## General notes
 
