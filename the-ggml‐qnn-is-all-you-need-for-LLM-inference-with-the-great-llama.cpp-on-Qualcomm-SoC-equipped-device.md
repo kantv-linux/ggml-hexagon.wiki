@@ -99,7 +99,7 @@ TBD
   - Support OPs
     - GGML_OP_ADD
   - NPU RPC feature(PoC has done on 04/2024)
-    - disabled
+    - enabled in a special branch, but there are some unknown issues
 
 04/2024
  - <a href="https://github.com/zhouwg/kantv/issues/121">PoC:add QNN backend for Qualcomm mobile SoC</a>
