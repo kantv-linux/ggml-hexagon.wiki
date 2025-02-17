@@ -126,7 +126,7 @@ of course,it's great that the official PR of ggml-qnn's implementation from Qual
 
 - ...
 
-**Updated news on 02-24-2024,22:43**
+**Updated news on 02-14-2024,22:43**
 
 
 we just know that:Qualcomm engineers have been participating in llama.cpp development for some time now ;-) 
