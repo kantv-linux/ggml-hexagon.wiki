@@ -18,7 +18,7 @@ btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's
 
  core team member:
 
-- a former system software programmer of Android @[UniSoC](https://www.unisoc.com/en_us/) & @Xiaomi whom has very limited knowledge about hardcore AI tech
+- a former experienced system software programmer of Android @[UniSoC](https://www.unisoc.com/en_us/) & @Xiaomi whom has very limited knowledge about hardcore AI tech
 <!--
 - one is from XiDian University whom is very busy
 - one is from China's top IT company(generally speaking, we call them as IT factory in China) whom is very busy
