@@ -479,6 +479,8 @@ cons:  there mightbe performance concern in ggml-qnn backend
 ![Image](https://github.com/user-attachments/assets/edae8ae7-bfc3-4cd9-83df-b037bfe37170)
 
 prons: this approach might be equivalent to the principle shown in the above quoted code, and  we guess that's the secret of how to utilize the Hexagon NPU maximally in QNN backend. we don't know why there is such big difference between ggml-qnn and ggml-sycl/ggml-cann/ggml-opencl.
+
+
 cons: can not take advantage of backend scheduler feature and too much work load
 
 there are many undocumented(or not very clear) technical details in QNN SDK, so we think the necessary technical support should be provided from Qualcomm's tech team even we reach the final mission according to the first approach with help from the great llama.cpp community.
