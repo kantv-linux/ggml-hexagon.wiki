@@ -13,5 +13,8 @@ core team member:
 
 -->
 
+our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>), especially got [**breakthrough** help from chiwwang@Qualcomm Technologies Inc](https://github.com/zhouwg/kantv/issues/121#issuecomment-2036126962). we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a>.
+
 our implementation of ggml-qnn might be the first open-source implementation of ggml-qnn in the llama.cpp community, any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, all we did here will be seen in the upstream llama.cpp community, thanks for you help.
 
+of course, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp community.
