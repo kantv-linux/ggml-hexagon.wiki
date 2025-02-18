@@ -28,6 +28,10 @@ btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's
 
 -->
 
+any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you.
+
+any programmers/developers/experts/device-AI tech enthusiast interested in this open source project can leave comments here, then we'll send invitation to you. 
+
 ## How to setup dev envs on a Linux machine
 
 Ubuntu 20.04,22.04 is validated and recommended, other Linux distributions might be also ok.
