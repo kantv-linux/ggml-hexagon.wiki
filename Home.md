@@ -34,7 +34,9 @@ the dev activity in this project can be done in pure command line without any ID
 - download and install Qualcomm QNN SDK accordingly from https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk
 - utilize our self-made script build-run-android.sh to download Android SDK automatically
 
-## How to build ggml‐qnn source code for Android and verify ggml-qnn backend on Qualcomm Snapdragon mobile SoC based Android smartphone
+## How to build ggml‐qnn source code for Android and verify ggml-qnn backend 
+
+currently we only focus on Android smartphone which equipped with Qualcomm Snapdragon mobile SoC(such as Snapdragon 8 Gen2, Snapdragon 8 Gen3, Snapdragon 8 Gen4).
 
 ```  
   git clone https://github.com/kantv-ai/llama.cpp
