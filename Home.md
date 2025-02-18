@@ -32,7 +32,7 @@ Ubuntu 20.04,22.04 is validated and recommended, other Linux distributions might
 the dev activity in this project can be done in pure command line without any IDE, so <b>setup dev envs is very simple</b>:
 
 - download and install Qualcomm QNN SDK accordingly from https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk
-- utilize our self-made script build-run-android.sh to download Android SDK automatically
+- utilize our self-made script build-run-android.sh to download Android SDK automatically(pls see below section)
 
 ## How to build ggml‐qnn source code for Android and verify ggml-qnn backend 
 
