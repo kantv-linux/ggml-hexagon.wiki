@@ -54,3 +54,8 @@ currently we only focus on Android smartphone which equipped with Qualcomm Snapd
 ```
 
 for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help troubleshooting work.
+
+
+## Acknowledgement
+
+we heavily depend on the great <a href="https://github.com/ggerganov/llama.cpp/">llama.cpp</a> & FFmpeg and thanks for their exceptional contributions sincerely.
