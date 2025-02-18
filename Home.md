@@ -12,5 +12,6 @@ core team member:
 - one is from China's top IT company(generally speaking, we call them as IT factory in China) whom is very busy
 
 -->
-any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, thanks for you help.
+
+our implementation of ggml-qnn might be the first open-source implementation of ggml-qnn in the llama.cpp community, any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, thanks for you help.
 
