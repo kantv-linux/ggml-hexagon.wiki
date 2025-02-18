@@ -21,6 +21,11 @@ our implementation **put main logic in one single source file(ggml-qnn.cpp)** be
 
 ## How to setup dev envs on a Linux machine(Ubuntu 20.04,22.04 is preferred)
 
+the dev activity in this project can be done in pure command line without any IDE, so setup dev envs is very simple:
+
+- download and install Qualcomm QNN SDK accordingly from https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk
+- utilize our self-made script build-run-android.sh to download Android SDK automatically
+
 ## How to build ggml‐qnn source code for Android and verify ggml-qnn backend on Qualcomm Snapdragon mobile SoC based Android smartphone
 
 ```  
