@@ -7,7 +7,7 @@ our implementation of ggml-qnn is mainly porting from <a href="https://github.co
 
 our implementation **put main logic in one single source file(ggml-qnn.cpp)** because it's very **helpful** for other experienced programmers be involved  in dev activity which **similar to** what ggerganov did in [the very beginning of ggml.c](https://github.com/ggml-org/ggml/blob/d406ddb970f68fec6305807f4e8e2535caed1af4/src/ggml.c)/llama.cpp or what Intel did in [the very beginning of ggml-sycl.cpp](https://github.com/ggml-org/ggml/blob/c0052c1a35d6d467345f440c2620faa69d942339/src/ggml-sycl.cpp) or what **Qualcomm** did in [the very beginning of ggml-opencl.cpp](https://github.com/ggerganov/llama.cpp/blob/master/ggml/src/ggml-opencl/ggml-opencl.cpp). another main reason of this coding style is we think <b>this will make the developers' workflow more easily</b>: 
 - try to overcome all relevant technical issues/difficulties with a specified op GGML_OP_ADD or GGML_OP_MUL_MAT
-- then expand other ggml ops accordingly with help from AI experts in the upstream llama.cpp community
+- then expand other ggml ops accordingly with team-work from AI experts in the upstream llama.cpp community
 - the last step is code reconstruction via complex C++ encapsulation for a real project or specified need.
 
 
