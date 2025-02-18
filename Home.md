@@ -25,7 +25,9 @@ btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's
 
 -->
 
-## How to setup dev envs on a Linux machine(Ubuntu 20.04,22.04 is preferred)
+## How to setup dev envs on a Linux machine
+
+Ubuntu 20.04,22.04 is validated and recommended, other Linux distros might be also ok.
 
 the dev activity in this project can be done in pure command line without any IDE, so setup dev envs is very simple:
 
