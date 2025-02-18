@@ -16,19 +16,20 @@ our implementation of ggml-qnn <b>might be the first open-source implementation 
 
 btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp community.
 
-
+<!--
 ## Team member
 
  core team member:
 
 - a former experienced system software programmer of Android @[UniSoC](https://www.unisoc.com/en_us/) & @Xiaomi whom has very limited knowledge about hardcore AI tech
-<!--
+
 - one is from XiDian University whom is very busy
 - one is from China's top IT company(generally speaking, we call them as IT factory in China) whom is very busy
 
 -->
 
 any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
+
 
 ## How to setup dev envs on a Linux machine
 
