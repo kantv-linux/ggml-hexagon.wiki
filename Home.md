@@ -19,6 +19,7 @@ our implementation **put main logic in one single source file(ggml-qnn.cpp)** be
 
 -->
 
+## How to setup dev envs on a Linux machine(Ubuntu 20.04,22.04 is preferred)
 
 ## How to build ggml‐qnn source code for Android and verify ggml-qnn backend on Qualcomm Snapdragon mobile SoC based Android smartphone
 
