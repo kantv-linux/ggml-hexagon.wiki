@@ -28,7 +28,7 @@ btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's
 
 -->
 
-any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you.
+any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
 
 ## How to setup dev envs on a Linux machine
 
