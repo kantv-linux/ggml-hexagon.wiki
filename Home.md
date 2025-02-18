@@ -29,7 +29,7 @@ btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's
 
 Ubuntu 20.04,22.04 is validated and recommended, other Linux distributions might be also ok.
 
-the dev activity in this project can be done in pure command line without any IDE, so setup dev envs is very simple:
+the dev activity in this project can be done in pure command line without any IDE, so <b>setup dev envs is very simple</b>:
 
 - download and install Qualcomm QNN SDK accordingly from https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk
 - utilize our self-made script build-run-android.sh to download Android SDK automatically
