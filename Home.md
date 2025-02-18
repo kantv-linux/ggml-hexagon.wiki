@@ -13,5 +13,5 @@ core team member:
 
 -->
 
-our implementation of ggml-qnn might be the first open-source implementation of ggml-qnn in the llama.cpp community, any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, thanks for you help.
+our implementation of ggml-qnn might be the first open-source implementation of ggml-qnn in the llama.cpp community, any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, all we did here will be seen in the upstream llama.cpp community, thanks for you help.
 
