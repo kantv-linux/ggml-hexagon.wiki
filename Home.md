@@ -47,3 +47,5 @@ currently we only focus on Android smartphone which equipped with Qualcomm Snapd
   ./scripts/build-run-android.sh run_llamacli   (running llama-cli on Android pohone)
   ./scripts/build-run-android.sh run_testop     (running test-backend-ops on Android phone)
 ```
+
+for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help troubleshooting work.
