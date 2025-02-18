@@ -466,7 +466,7 @@ int qnn_saver_main(int argc, char **argv) {
 
 we already found that there are different technical paths to utilize the Qualcomm Hexagon NPU in ggml-qnn via QNN SDK:
 
-1. the general approach in many ggml backend(such as ggml-sycl, ggml-cann, ggml-opencl...), this approach can been found at current implementation of ggml-qnn backend in [source file ggml-qnn.cpp](https://github.com/kantv-ai/llama.cpp/blob/kantvai-ggmlqnn/ggml/src/ggml-qnn/ggml-qnn.cpp):
+1. the general approach in many ggml backend(such as ggml-sycl, ggml-cann, ggml-opencl...), this approach can be found at current implementation of ggml-qnn backend in [source file ggml-qnn.cpp](https://github.com/kantv-ai/llama.cpp/blob/kantvai-ggmlqnn/ggml/src/ggml-qnn/ggml-qnn.cpp):
 
 ![Image](https://github.com/user-attachments/assets/fdae9f4e-e26b-4236-9ad2-63298cdfe66e)
 
