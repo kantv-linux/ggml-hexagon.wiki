@@ -73,7 +73,7 @@ for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help tro
 
 ## Roadmap
  - fix relative issues in kantvai-ggmlqnn-npurpc branch
- - performance
+ - [performance](https://github.com/kantv-ai/llama.cpp/wiki/mapping-ggml-compute-graph-to-QNN-compute-graph)
 
 ## Acknowledgement
 
