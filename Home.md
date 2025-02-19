@@ -72,7 +72,8 @@ for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help tro
  - <a href="https://github.com/zhouwg/kantv/issues/121">PoC:add QNN backend for Qualcomm mobile SoC</a>
 
 ## Roadmap
- - fix all relative issues in kantvai-ggmlqnn-npurpc branch
+ - fix relative issues in kantvai-ggmlqnn-npurpc branch
+ - performance
 
 ## Acknowledgement
 
