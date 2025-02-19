@@ -93,20 +93,7 @@ we can find that this backend works fine as expected from the log output  of "ad
 
 TBD
 
-## Status
-02/2025
- - <b>data path</b> of ggml-qnn backend works **pretty good** as expected with whisper.cpp and llama.cpp and the official command line tool "test-backend-ops" & "llama-cli" has verified on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone)
-  - Support OPs
-    - GGML_OP_ADD: this is skeleton, we will try to overcome all relevant technical issues with this specified op. then we can expand other ggml ops according to expertise. this is why we <b>repeatedly emphasize "putting the main logic in one source file (ggml-qnn.cpp) before code  reconstruction</b> through complex C++ encapsulation".
-  - NPU RPC feature([PoC has done in project KanTV](https://github.com/zhouwg/kantv/blob/ggml-qnn-quantize/core/ggml/llamacpp/ggml-qnn.cpp#L2193) on 04/2024)
-    - enabled in [a special branch](https://github.com/kantv-ai/llama.cpp/tree/kantvai-ggmlqnn-npurpc), but there are some unknown issues
 
-04/2024
- - <a href="https://github.com/zhouwg/kantv/issues/121">PoC:add QNN backend for Qualcomm mobile SoC</a>
-
-## Roadmap
- - fix all relative issues in kantvai-ggmlqnn-npurpc branch
- - offload mulmat to Qualcomm Hexagon NPU(this is not a mandatory step for this project because there are many AI experts in upstream llama.cpp community) 
 
 ## General notes
 
