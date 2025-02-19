@@ -60,7 +60,7 @@ for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help tro
 
 ## Status
 02/2025
- - <b>data path</b> of ggml-qnn backend works **pretty good** as expected with whisper.cpp and llama.cpp and the official command line tool "test-backend-ops" & "llama-cli" has <b>verified</b> on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone)
+ - <b>data path</b> of ggml-qnn backend works **pretty good** as expected with whisper.cpp and llama.cpp and the official command line tool "test-backend-ops" & "llama-cli" has <b>verified</b> on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone), also verified with a standard Android APP with ASR inference via whisper.cpp and LLM inference via llama.cpp.
   - Support OPs
     - GGML_OP_ADD: this is a simple skeleton, we will try to overcome all relevant technical issues with this specified op. then we can expand other ggml ops according to expertise. this is why we <b>repeatedly emphasize "putting the main logic in one source file (ggml-qnn.cpp) before code  reconstruction</b> through complex C++ encapsulation".
     - GGML_OP_MUL_MAT: this is a complicated skeleton, can expand to other ops accordingly
