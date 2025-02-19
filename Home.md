@@ -13,7 +13,7 @@ our implementation **put main logic in one single source file(ggml-qnn.cpp)** be
 
 our implementation of ggml-qnn <b>might be the first open-source implementation of ggml-qnn in the llama.cpp community</b>（whole story can be found at [here](https://github.com/zhouwg/kantv/issues/246)) , any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, all we did here will be seen in the upstream llama.cpp community, thanks for you help. of course, hard-forking our implementation and then <b>code reconstruction through complicated C++ encapsulation</b> is also greatly welcomed because we sincerely respect the freedom of everyone in llama.cpp community and we agree that's also the GGML way: <b>try crazy ideas, build wild demos, and push the edge of what’s possible.</b>
 
-**our implementation is a concise implementation, our goal is to make every domain programmers can understanding our codes quickly and easily.** we think this will very helpful for llama.cpp community.
+**our implementation is a concise implementation, our goal is to make every domain programmers can understand our codes quickly and easily**(that's the reason we call this a concise open source <b>reference</b> implementation). we think this will very helpful for llama.cpp community.
 
 
 any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
