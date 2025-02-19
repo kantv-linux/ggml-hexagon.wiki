@@ -470,7 +470,7 @@ we already found that there are different technical paths to utilize the Qualcom
 
 ![Image](https://github.com/user-attachments/assets/fdae9f4e-e26b-4236-9ad2-63298cdfe66e)
 
-prons: this approach can benefit greatly from the excellent "backend scheduler" feature in the ggml backend subsystem, can be a "funtional implementation" or a good starting-point in the upstream llama.cpp community. accordingly, this approach can be verified easily with our self-made [script build-run-android.sh](https://github.com/kantv-ai/llama.cpp/blob/kantvai-ggmlqnn/scripts/build-run-android.sh)
+prons: this approach can benefit greatly from the excellent "backend scheduler" feature in the ggml backend subsystem, can be a "functional implementation" or a good starting-point in the upstream llama.cpp community. accordingly, this approach can be verified easily with our self-made [script build-run-android.sh](https://github.com/kantv-ai/llama.cpp/blob/kantvai-ggmlqnn/scripts/build-run-android.sh)
 
 cons:  there mightbe performance concern in ggml-qnn backend
 
