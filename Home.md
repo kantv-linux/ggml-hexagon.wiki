@@ -64,6 +64,7 @@ for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help tro
   
  - Support OPs
     - GGML_OP_ADD: this is a simple skeleton, we will try to overcome all relevant technical issues with this specified op. then we can expand other ggml ops according to expertise. this is why we <b>repeatedly emphasize "putting the main logic in one source file (ggml-qnn.cpp) before code  reconstruction</b> through complex C++ encapsulation".
+    - GGML_OP_MUL: similar to GGML_OP_ADD
     - GGML_OP_MUL_MAT: this is a complicated skeleton, can expand to other ops accordingly
 
   - NPU RPC feature([PoC has done in project KanTV](https://github.com/zhouwg/kantv/blob/ggml-qnn-quantize/core/ggml/llamacpp/ggml-qnn.cpp#L2193) on 04/2024)
