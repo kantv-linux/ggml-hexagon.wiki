@@ -75,24 +75,6 @@ Qualcomm® AI Engine Direct API and the associated software stack provides all t
 
 The ggml-qnn(aka llama.cpp QNN backend) is intended to accelerate LLM inference by the great llama.cpp on **Qualcomm SoC** equipped device, such as Android smartphone, WoA(Windows on ARM) device.
 
-## How to build ggml‐qnn source code for Android and verify ggml-qnn backend on Qualcomm Snapdragon mobile SoC based Android smartphone
-
-```  
-  git clone https://github.com/kantv-ai/llama.cpp
-  cd llama.cpp
-  git checkout kantvai-ggmlqnn
-  ./scripts/build-run-android.sh build          (it'll setup local build envs automatically and build the entire project)
-  ./scripts/build-run-android.sh updateqnnlib   (upload Qualcomm's QNN binary runtime libs to Android phone)
-  ./scripts/build-run-android.sh run_llamacli   (running llama-cli on Android pohone)
-  ./scripts/build-run-android.sh run_testop     (running test-backend-ops on Android phone)
-```
-
-we can find that this backend works fine as expected from the log output  of "adb logcat | grep ggml-qnn".
-
-## How to build ggml‐qnn source code for WoA(Windows on ARM) device
-
-TBD
-
 
 
 ## General notes
