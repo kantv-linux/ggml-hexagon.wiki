@@ -56,7 +56,15 @@ currently we only focus on Android smartphone which equipped with Qualcomm Snapd
   ./scripts/build-run-android.sh run_testop     (running test-backend-ops on Android phone)
 ```
 
+we can find that this backend works fine as expected from the log output  of "adb logcat | grep ggml-qnn".
 for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help troubleshooting work.
+
+
+## How to build ggml‐qnn source code for Snapdragon based WoA(Windows on ARM) device
+
+TBD(this will be finished in the upstream llama.cpp community)
+
+
 
 ## Status
 02/2025
