@@ -47,8 +47,8 @@ the dev activity in this project can be done in pure command line without any ID
 currently we only focus on Android smartphone which equipped with Qualcomm Snapdragon mobile SoC(such as Snapdragon 8 Gen2, Snapdragon 8 Gen3, Snapdragon 8 Gen4).
 
 ```  
-  git clone https://github.com/kantv-ai/llama.cpp
-  cd llama.cpp
+  git clone https://github.com/kantv-ai/ggml-qnn
+  cd ggml-qnn
   git checkout kantvai-ggmlqnn
   ./scripts/build-run-android.sh build          (it'll setup local build envs automatically and build the entire project)
   ./scripts/build-run-android.sh updateqnnlib   (upload Qualcomm's QNN binary runtime libs to Android phone)
