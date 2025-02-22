@@ -83,6 +83,7 @@ TBD(this will be finished in the upstream llama.cpp community)
 
 ## Roadmap
  - fix relative issues in kantvai-ggmlqnn-npurpc branch
+ - porting to Snapdragon SoC based WoA(Windows on ARM) device
  - [performance](https://github.com/kantv-ai/llama.cpp/wiki/mapping-ggml-compute-graph-to-QNN-compute-graph)
 
 ## Acknowledgement
