@@ -25,7 +25,7 @@ of course, hard-forking our implementation and then <b>code reconstruction throu
 
 - a former experienced system software programmer of Android/embedded system, but has very limited knowledge about hardcore AI tech
 
-any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
+any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [drop comments here](https://github.com/kantv-ai/ggml-qnn/discussions), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
 
 <!--
 - one is from XiDian University whom is very busy
