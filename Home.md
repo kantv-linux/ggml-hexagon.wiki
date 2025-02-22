@@ -3,8 +3,6 @@ Welcome to the ggml-qnn wiki, all technical docs about ggml-qnn can be found at 
 ## Background
 we currently focus on <a href="https://github.com/kantv-ai/llama.cpp/blob/kantvai-ggmlqnn/ggml/src/ggml-qnn/ggml-qnn.cpp"> ggml-qnn's implementation</a> which alreay is a functional implementation and has <b>verified</b> with the official llama-cli and test-backend-ops command line tool on Qualcomm Snapdragon 8 Gen3 equipped Android phone. we'd like to provide a <b>concise</b>(means NO complex/complicated/redundant/… encapsulation) open source <b>reference implementation </b> of <a href="https://github.com/kantv-ai/llama.cpp/wiki/the-ggml%E2%80%90qnn-is-all-you-need-for-LLM-inference-with-the-great-llama.cpp-on-Qualcomm-SoC-equipped-device">ggml-qnn backend</a> and build public good for the great <a href="https://github.com/ggerganov/llama.cpp/">llama.cpp community</a>.
 
-our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>), especially got [**breakthrough** help from chiwwang@Qualcomm Technologies Inc](https://github.com/zhouwg/kantv/issues/121#issuecomment-2036126962). we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a>.
-
 our implementation **put main logic in one single source file(ggml-qnn.cpp)** because it's very **helpful** for other experienced programmers be involved  in dev activity which **similar to** what ggerganov did in [the very beginning of ggml.c](https://github.com/ggml-org/ggml/blob/d406ddb970f68fec6305807f4e8e2535caed1af4/src/ggml.c)/llama.cpp or what Intel did in [the very beginning of ggml-sycl.cpp](https://github.com/ggml-org/ggml/blob/c0052c1a35d6d467345f440c2620faa69d942339/src/ggml-sycl.cpp) or what **Qualcomm** did in [the very beginning of ggml-opencl.cpp](https://github.com/ggerganov/llama.cpp/blob/master/ggml/src/ggml-opencl/ggml-opencl.cpp). another main reason of this coding style is we think <b>this will make the developers' workflow more easily</b>: 
 - try to overcome all relevant technical issues/difficulties with a specified op GGML_OP_ADD or GGML_OP_MUL_MAT
 - then expand other ggml ops accordingly with team-work from AI experts in the upstream llama.cpp community
@@ -83,5 +81,7 @@ TBD(this will be finished in the upstream llama.cpp community)
 
 
 ## Acknowledgement
+
+our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>), especially got [**breakthrough** help from chiwwang@Qualcomm Technologies Inc](https://github.com/zhouwg/kantv/issues/121#issuecomment-2036126962). we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a>.
 
 we heavily depend on the great <a href="https://github.com/ggerganov/llama.cpp/">llama.cpp</a> & FFmpeg and thanks for their exceptional contributions sincerely.
