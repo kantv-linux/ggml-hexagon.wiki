@@ -487,7 +487,7 @@ there are many undocumented(or not very clear) technical details in QNN SDK, so 
 
 3. the dedicated tech provided by Qualcomm(although the QNN SDK also provided by Qualcomm), such as [QNNSample](https://github.com/zhouwg/kantv/tree/ggml-qnn-quantize/core/ggml/qnnsample) or [XiaoMiStableDiffusionOnDevice](https://github.com/XiaoMi/StableDiffusionOnDevice/blob/QNN/app/src/main/cpp/src/qcom/QCOMModel.cpp), we think this approach doesn't make sense in ggml-qnn's implementation.
 
-4. https://github.com/quic/aimet
+4. the dedicated tech stack (https://github.com/quic/aimet) provided by Qualcomm, we also think this approach doesn't make sense in ggml-qnn's implementation.
 
 
 correction from domain technical experts is greatly welcomed and appricated. 
