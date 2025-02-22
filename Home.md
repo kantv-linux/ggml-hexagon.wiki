@@ -8,7 +8,7 @@ our implementation **put main logic in one single source file(ggml-qnn.cpp)** be
 - then expand other ggml ops accordingly with team-work from AI experts in the upstream llama.cpp community
 - the last step is code reconstruction via complex C++ encapsulation for a real project or specified need(this is not necessary step)
 
-**our implementation is a concise implementation, our goal is to make every domain programmers can understand codes and technical details quickly** (that's the reason we call this a concise open source <b>reference</b> implementation). we think this will be very helpful to the llama.cpp community.
+**our implementation is a concise implementation and focus on the final mission "how to utilize the Hexagon NPU maximally", our goal is to make every domain programmers can understand codes and technical details quickly** (that's the reason we call this a concise open source <b>reference</b> implementation). we think this will be very helpful to the llama.cpp community.
 
 
 btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp community.
