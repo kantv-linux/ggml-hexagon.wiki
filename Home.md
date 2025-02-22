@@ -11,8 +11,6 @@ our implementation **put main logic in one single source file(ggml-qnn.cpp)** be
 **our implementation is a concise implementation, our goal is to make every domain programmers can understand codes and technical details quickly** (that's the reason we call this a concise open source <b>reference</b> implementation). we think this will be very helpful to the llama.cpp community.
 
 
-any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
-
 btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's implementation to the upstream llama.cpp which similar to what Intel/Huawei/AMD/Moore Threads did in the upstream llama.cpp community.
 
 ## Highlight
@@ -26,6 +24,8 @@ of course, hard-forking our implementation and then <b>code reconstruction throu
  core team member @zhouwg:
 
 - a former experienced system software programmer of Android/embedded system, but has very limited knowledge about hardcore AI tech
+
+any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [leave comments here](https://github.com/kantv-ai/llama.cpp/pull/1), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
 
 <!--
 - one is from XiDian University whom is very busy
