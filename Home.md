@@ -85,6 +85,6 @@ TBD(this will be finished in the upstream llama.cpp community)
 
 ## Acknowledgement
 
-our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>), especially got [**breakthrough** help from chiwwang@Qualcomm Technologies Inc](https://github.com/zhouwg/kantv/issues/121#issuecomment-2036126962). we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a>.
+our implementation of ggml-qnn is mainly porting from <a href="https://github.com/pytorch/executorch/tree/main/backends/qualcomm">executorch</a>(the QNN backend's implementation in executorch comes from <b><a href="https://www.qualcomm.com/">Qualcomm</a></b>), especially got [**breakthrough** help from chiwwang@Qualcomm Technologies Inc](https://github.com/zhouwg/kantv/issues/121#issuecomment-2036126962). we also got a meaningful help from <a href="https://github.com/XiaoMi/StableDiffusionOnDevice">XiaoMi-StableDiffusionOnDevice</a>.
 
 we heavily depend on the great <a href="https://github.com/ggerganov/llama.cpp/">llama.cpp</a> & FFmpeg and thanks for their exceptional contributions sincerely.
