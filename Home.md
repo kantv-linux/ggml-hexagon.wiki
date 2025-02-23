@@ -30,7 +30,7 @@ of course, hard-forking our implementation and then <b>code reconstruction throu
 - a very young experienced programmer whom has proven-record and broad tech skillsets
 
 consultant：
-- a domain tech expert from China's top IT factory
+- a domain tech expert from China's top IT company
 
 any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [drop comments here](https://github.com/kantv-ai/ggml-qnn/discussions), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
 
