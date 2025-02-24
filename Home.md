@@ -23,7 +23,7 @@ of course, hard-forking our implementation and then <b>code reconstruction throu
 
 @zhouwg:
 
-- a former experienced system software programmer of Android/Linux system at semiconductor company, but has very limited knowledge about hardcore AI tech
+- a former experienced system software programmer of Android/Linux at semiconductor company, but has very limited knowledge about hardcore AI tech
 
 consultant：
 - a domain(non-AI) tech expert from China's top IT company whom joined on 02/15/2025
