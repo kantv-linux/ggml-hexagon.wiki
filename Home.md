@@ -33,7 +33,7 @@ consultant：
 
 any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [drop comments here](https://github.com/kantv-ai/ggml-qnn/discussions), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
 
-all our development activities here are volunteer activities, **no KPI, no timeline**, no intention to be involved in meaningless competition because China has been **excessive involution** too much, we are here just for fun. so no intention to cooperation with us and hard-forking our implementation and then <b>code reconstruction through complicated C++ encapsulation</b> is greatly welcomed because we sincerely respect the freedom of everyone in llama.cpp community and we agree that's also the GGML way: <b>try crazy ideas, build wild demos, and push the edge of what’s possible.</b>
+all our development activities here are volunteer activities, **no KPI, no timeline**, no intention to be involved in meaningless competition because **excessive involution** can be seen everywhere in China, we are here just for fun. so no intention to cooperation with us and hard-forking our implementation and then <b>code reconstruction through complicated C++ encapsulation</b> is greatly welcomed because we sincerely respect the freedom of everyone in llama.cpp community and we agree that's also the GGML way: <b>try crazy ideas, build wild demos, and push the edge of what’s possible.</b>
 
 
 <!--
