@@ -22,7 +22,7 @@ our implementation of ggml-qnn <b>might be the first open-source implementation 
 
 @zhouwg:
 
-- a former experienced system software programmer of Android, but has very limited knowledge about hardcore AI tech, trying to keep up with the times by learning hardcore AI tech through the concise and great ggml/llama.cpp.
+- a former experienced system software programmer of Android&Linux, but has very limited knowledge about hardcore AI tech, trying to keep up with the times by learning hardcore AI tech through the concise and great ggml/llama.cpp.
 
 consultant：
 - a domain(non-AI) tech expert from China's top IT company whom joined on 02/15/2025
