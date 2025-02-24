@@ -72,7 +72,7 @@ for experienced programmers, we can use "adb logcat | grep ggml-qnn" to help tro
 
 ## How to build ggml‐qnn source code for Snapdragon based WoA(Windows on ARM) device
 
-TBD(this will be finished in the upstream llama.cpp community)
+TBD(there already a Windows Port in a forked llama.cpp project)
 
 
 
