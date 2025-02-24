@@ -27,7 +27,7 @@ of course, hard-forking our implementation and then <b>code reconstruction throu
 
 @FranzKafkaYu:
 
-- a very young experienced programmer whom has proven-record and broad tech skillsets
+- a very young experienced programmer whom has proven-record and broad tech skillsets and joined on 02/22/2025
 
 consultant：
 - a domain tech expert from China's top IT company
