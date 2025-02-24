@@ -82,7 +82,7 @@ TBD(I have nothing knowledge about Windows programming and there already a Windo
   - refine the original implementation
   - troubleshooting NPU RPC feature([PoC has done in project KanTV](https://github.com/zhouwg/kantv/blob/ggml-qnn-quantize/core/ggml/llamacpp/ggml-qnn.cpp#L2193) on 04/2024)
     - enabled in [a special branch](https://github.com/kantv-ai/llama.cpp/tree/kantvai-ggmlqnn-npurpc), but there are some unknown issues
-  - the existing implementation is a functional implementation and can be a good PR to upstream llama.cpp community, hope a well-known tech expert or tech leader or regular employee from China/US/EU's top IT company(such as Qualcomm, NVIDIA, Intel, IBM, ARM, Redhat, Huawei, Xiaomi...)can help us to submit this PR. currently I'm an independent programmer with @gmail.com
+  - the existing implementation is a functional implementation and can be a PR to upstream llama.cpp community<!--, hope a well-known tech expert or tech leader or regular employee from China/US/EU's top IT company(such as Qualcomm, NVIDIA, Intel, IBM, ARM, Redhat, Huawei, Xiaomi...)can help us to submit this PR. currently I'm an independent programmer with @gmail.com-->
 
 04/2024
  - <a href="https://github.com/zhouwg/kantv/issues/121">PoC:add QNN backend for Qualcomm mobile SoC</a>
