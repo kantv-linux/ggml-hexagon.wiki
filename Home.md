@@ -79,7 +79,7 @@ TBD(I have nothing knowledge about Windows programming and there already a Windo
 ## Status
 02/2025
   - thanks to the huge changes in the software architecture in the latest upstream llama.cpp (especially the introduction and maturation of the "backend scheduler" feature), <b>data path</b> of ggml-qnn backend works **pretty good** as expected with whisper.cpp and llama.cpp and the official command line tool "test-backend-ops" & "llama-cli" has <b>verified</b> on Xiaomi14(Qualcomm Snapdragon 8 Gen3 equipped Android phone), also verified with a standard Android APP with ASR inference via whisper.cpp and LLM inference via llama.cpp.
-  - the existing implementation is a functional implementation and can be a good PR to upstream llama.cpp community.
+  - the existing implementation is a functional implementation and can be a good PR to upstream llama.cpp community, hope a well-known or tech experts from China's top IT company or US's top IT company can help us to submit this PR.
   - troubleshooting NPU RPC feature([PoC has done in project KanTV](https://github.com/zhouwg/kantv/blob/ggml-qnn-quantize/core/ggml/llamacpp/ggml-qnn.cpp#L2193) on 04/2024)
     - enabled in [a special branch](https://github.com/kantv-ai/llama.cpp/tree/kantvai-ggmlqnn-npurpc), but there are some unknown issues
 
