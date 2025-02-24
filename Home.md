@@ -15,7 +15,7 @@ btw, it's great that Qualcomm's QTI/QuIC can submit an official PR of ggml-qnn's
 
 ## Highlight
 
-our implementation of ggml-qnn <b>might be the first open-source implementation of ggml-qnn in the llama.cpp community</b>（whole story can be found at [here](https://github.com/zhouwg/kantv/issues/246)) , any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, all we did here will be seen in the upstream llama.cpp community, thanks for your help. 
+our implementation of ggml-qnn <b>might be the first open-source implementation of ggml-qnn in the llama.cpp community</b>（whole story can be found at [here](https://github.com/zhouwg/kantv/issues/246)) , any programmers/developers/experts/device-ai tech enthusiast interested in ggml-qnn can contribute ideas or codes here, all we did here would be seen in the upstream llama.cpp community, thanks for your help. 
 
 
 ## Team member
@@ -33,7 +33,7 @@ consultant：
 
 any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [drop comments here](https://github.com/kantv-ai/ggml-qnn/discussions), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
 
-all our development activities here are volunteer activities, **no KPI, no timeline**, no intention to be involved in meaningless competition because China has been **excessive involution** too much, we are here just for fun. so hard-forking our implementation and then <b>code reconstruction through complicated C++ encapsulation</b> is greatly welcomed because we sincerely respect the freedom of everyone in llama.cpp community and we agree that's also the GGML way: <b>try crazy ideas, build wild demos, and push the edge of what’s possible.</b>
+all our development activities here are volunteer activities, **no KPI, no timeline**, no intention to be involved in meaningless competition because China has been **excessive involution** too much, we are here just for fun. so no intention to cooperation with us and hard-forking our implementation and then <b>code reconstruction through complicated C++ encapsulation</b> is greatly welcomed because we sincerely respect the freedom of everyone in llama.cpp community and we agree that's also the GGML way: <b>try crazy ideas, build wild demos, and push the edge of what’s possible.</b>
 
 
 <!--
