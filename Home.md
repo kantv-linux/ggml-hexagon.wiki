@@ -3,8 +3,6 @@ Welcome to the ggml-qnn wiki, all technical docs about ggml-qnn can be found at 
 ## Background
 we currently focus on <a href="https://github.com/kantv-ai/llama.cpp/blob/kantvai-ggmlqnn/ggml/src/ggml-qnn/ggml-qnn.cpp"> ggml-qnn's implementation</a> which alreay is a functional implementation and has <b>verified</b> with the official llama-cli and test-backend-ops command line tool on Qualcomm Snapdragon 8 Gen3 equipped Android phone. we'd like to provide a <b>concise</b>(means NO complex/complicated/redundant/… encapsulation) open source <b>reference implementation </b> of <a href="https://github.com/kantv-ai/llama.cpp/wiki/the-ggml%E2%80%90qnn-is-all-you-need-for-LLM-inference-with-the-great-llama.cpp-on-Qualcomm-SoC-equipped-device">ggml-qnn backend</a> and build public good for the great <a href="https://github.com/ggerganov/llama.cpp/">llama.cpp community</a>.
 
-all our development activities here are volunteer activities(no KPI, no timeline, no competition) and we hope to make some contributions to the great llama.cpp community.
-
 our implementation **put main logic in one single source file(ggml-qnn.cpp)** because it's very **helpful** for other experienced programmers be involved  in dev activity which **similar to** what ggerganov did in [the very beginning of ggml.c](https://github.com/ggml-org/ggml/blob/d406ddb970f68fec6305807f4e8e2535caed1af4/src/ggml.c)/llama.cpp or what Intel did in [the very beginning of ggml-sycl.cpp](https://github.com/ggml-org/ggml/blob/c0052c1a35d6d467345f440c2620faa69d942339/src/ggml-sycl.cpp) or what **Qualcomm** did in [the very beginning of ggml-opencl.cpp](https://github.com/ggerganov/llama.cpp/blob/master/ggml/src/ggml-opencl/ggml-opencl.cpp). another main reason of this coding style is we think <b>this will make the developers' workflow more easily</b>: 
 - try to overcome all relevant technical issues/difficulties with a specified op GGML_OP_ADD or GGML_OP_MUL_MAT
 - then expand other ggml ops accordingly with team-work from AI experts in the upstream llama.cpp community
@@ -35,6 +33,8 @@ consultant：
 - a very young experienced programmer whom has proven-record and broad tech skillsets and joined on 02/22/2025
 
 any programmers/developers/experts/device-AI tech enthusiast interested in this topic(ggml-qnn) can [drop comments here](https://github.com/kantv-ai/ggml-qnn/discussions), then we'll send collaborate invitation to you or you can submit PR to this forked llama.cpp project directly which similar to [this PR](https://github.com/kantv-ai/llama.cpp/pull/1).
+
+all our development activities here are volunteer activities(no KPI, no timeline, no competition) and we hope to make some contributions or build public good to the great llama.cpp community.another reason is that I(we) learnt/got too much from the open source community.
 
 <!--
 - one is from XiDian University whom is very busy
